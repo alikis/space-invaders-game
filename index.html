@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Space Invaders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div>Score: <span id="score">0</span></div>
+            <div>Lives: <span id="lives">3</span></div>
+            <div>Level: <span id="level">1</span></div>
+        </div>
+        <canvas id="game" width="800" height="600"></canvas>
+        <div class="overlay" id="overlay">
+            <h1 id="overlay-title">SPACE INVADERS</h1>
+            <p id="overlay-text">Arrow keys to move, Space to shoot</p>
+            <button id="start-btn">START</button>
+        </div>
+        <div class="instructions">
+            <span>&larr; &rarr; Move</span>
+            <span>Space: Shoot</span>
+            <span>P: Pause</span>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
